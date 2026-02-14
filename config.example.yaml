@@ -1,0 +1,34 @@
+agent:
+  gateway_url: "http://100.127.118.49:18789"
+  token: "open"
+  agent_id: "main"
+
+wake:
+  engine: "openwakeword"
+  model: "hey_jarvis"
+  threshold: 0.5
+
+stt:
+  engine: "whisper"  # or "deepgram"
+  whisper:
+    model: "base.en"
+    device: "cpu"
+  deepgram:
+    api_key: ""
+
+tts:
+  engine: "piper"  # or "elevenlabs"
+  piper:
+    model: "en_US-lessac-medium"
+  elevenlabs:
+    api_key: ""
+    voice_id: ""
+
+ui:
+  fullscreen: true
+  theme: "dark"
+
+audio:
+  input_device: null
+  output_device: null
+  sample_rate: 16000

@@ -1,0 +1,122 @@
+/* OpenClaw Assistant UI - Dark Theme */
+
+* {
+    font-family: "Segoe UI", "Noto Sans", "DejaVu Sans", sans-serif;
+    font-size: 14px;
+}
+
+QMainWindow, QWidget {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+
+/* Status Bar */
+#statusBar {
+    background-color: #16213e;
+    border-bottom: 1px solid #2a2a4a;
+}
+
+/* Transcript Panel */
+#transcriptText {
+    background-color: #0f0f23;
+    color: #e0e0e0;
+    border: none;
+    padding: 8px;
+    font-family: "Noto Sans Mono", "Consolas", "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    selection-background-color: #4a90d9;
+}
+
+/* Face Widget */
+#faceWidget {
+    background-color: #1a1a2e;
+    border-right: 1px solid #2a2a4a;
+}
+
+/* Artifact Panel */
+#artifactPanel {
+    background-color: #1a1a2e;
+}
+
+#artifactText {
+    background-color: #0f0f23;
+    color: #e0e0e0;
+    border: none;
+    padding: 12px;
+}
+
+/* Control Bar */
+#controlBar {
+    background-color: #16213e;
+    border-top: 1px solid #2a2a4a;
+}
+
+/* Push to Talk Button */
+#pttButton {
+    background-color: #4a90d9;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+#pttButton:pressed {
+    background-color: #e74c3c;
+}
+
+#pttButton:hover {
+    background-color: #5ba0e9;
+}
+
+/* Volume Slider */
+#volumeSlider::groove:horizontal {
+    border: none;
+    height: 6px;
+    background: #2a2a4a;
+    border-radius: 3px;
+}
+
+#volumeSlider::handle:horizontal {
+    background: #4a90d9;
+    width: 16px;
+    height: 16px;
+    margin: -5px 0;
+    border-radius: 8px;
+}
+
+#volumeSlider::sub-page:horizontal {
+    background: #4a90d9;
+    border-radius: 3px;
+}
+
+/* Splitter handles */
+QSplitter::handle {
+    background-color: #2a2a4a;
+}
+
+QSplitter::handle:horizontal {
+    width: 2px;
+}
+
+QSplitter::handle:vertical {
+    height: 2px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background: #0f0f23;
+    width: 8px;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background: #3a3a5a;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
